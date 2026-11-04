@@ -2,8 +2,8 @@
 
 I work on the part of robotics that keeps a robot knowing where it is when GNSS is weak or gone: IMU, GNSS/RTK, LiDAR and camera fusion, SLAM evaluation, and the firmware and field tests around them. Six years across sewer inspection probes, warehouse AMRs, drone swarms and autonomous vehicles, most of it on real hardware.
 
-**Portfolio:** [waseem1109.github.io](https://waseem1109.github.io) · **LinkedIn:** [waseem-sajjad](https://www.linkedin.com/in/waseem-sajjad-762956133/) 
-Based in Multan, Pakistan · open to relocation in Europe (EU Blue Card eligible)
+**Portfolio:** [waseem1109.github.io](https://waseem1109.github.io) · **LinkedIn:** [waseem-sajjad](https://www.linkedin.com/in/waseem-sajjad-762956133/) ·
+Based in Multan, Pakistan 
 
 #### Selected work
 
