@@ -19,7 +19,7 @@ I designed the encrypted LoRa mesh for 5 drones (ESP32, SX1278) and the formatio
 Fleet software for 10-12 robots with Open-RMF and Nav2. The robots switch localization method when the LiDAR scan stops matching the map. I also built a prototype that makes them stop for people and cranes.
 
 #### Now
-Running Hitchpoint on a map built by SLAM instead of the ideal one. Learning German (A1).
+Running Hitchpoint on a map built by SLAM instead of the ideal one.
 
 #### Tools
 C++, Python, ROS 2, Nav2, robot_localization, FAST-LIO2, LIO-SAM, Cartographer, PX4, Gazebo, Docker, ESP32, STM32, Jetson
