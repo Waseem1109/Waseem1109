@@ -1,7 +1,6 @@
 ### Waseem Sajjad
 
-I'm a robotics engineer with six years of work on mobile robots, drones and robot arms. I mostly do localization and navigation in ROS 2. I'm based in Pakistan and looking for a robotics job in Germany or elsewhere in the EU.
-
+I'm a robotics engineer with six years of work on mobile robots, drones and robot arms. I mostly do localization and navigation in ROS 2.
 [Portfolio with videos](https://waseem1109.github.io) | [LinkedIn](https://www.linkedin.com/in/waseem-sajjad-762956133/) | waseemsajjad1109@gmail.com
 
 ![Drone swarm flight test](swarm.gif)
